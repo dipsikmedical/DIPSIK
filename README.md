@@ -32,3 +32,7 @@ It belongs to **humanity**.
 
 ---
 *"Their memory honored. Their path continues."*
+
+## 📄 Project Overview Document
+Download the project summary and overview here:
+[DIPSIK Overview PDF](https://drive.google.com/file/d/18V8kYxZzCOITasT4WlRbmCvhN_C5Uf52/view)
