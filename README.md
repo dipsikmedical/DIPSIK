@@ -36,3 +36,7 @@ It belongs to **humanity**.
 ## 📄 Project Overview Document
 Download the project summary and overview here:
 [DIPSIK Overview PDF](https://drive.google.com/file/d/18V8kYxZzCOITasT4WlRbmCvhN_C5Uf52/view)
+
+## 📝 Read the Public Overview on Medium
+A simplified overview of the DIPSIK project is available on Medium:
+[DIPSIK: A Free Global Medical Diagnostic Network for 8 Billion People](https://medium.com/@dipsik.medical/title-dipsik-a-free-global-medical-diagnostic-network-for-8-billion-people-f545f373b477)
